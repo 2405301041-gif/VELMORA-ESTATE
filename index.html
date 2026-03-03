@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Velmora Estates — Ultra-luxury real estate. Discover the world's most exclusive properties curated for distinguished living.">
+    <title>Velmora Estates — Ultra-Luxury Real Estate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">VELMORA</div>
+            <div class="preloader-bar"><div class="preloader-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- Cursor Follower -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">VELMORA</span>
+                <span class="logo-sub">ESTATES</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#properties" class="nav-link">Properties</a></li>
+                <li><a href="#stats" class="nav-link">Legacy</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#contact" class="nav-cta">Schedule Viewing</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-link">Home</a></li>
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#properties" class="mobile-link">Properties</a></li>
+            <li><a href="#stats" class="mobile-link">Legacy</a></li>
+            <li><a href="#testimonials" class="mobile-link">Testimonials</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="images/hero-bg.png" alt="Luxury estate" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-up">
+                <span class="badge-line"></span>
+                <span>SINCE 1987 — CURATED LUXURY</span>
+                <span class="badge-line"></span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line reveal-up" style="--delay: 0.2s">Where Elegance</span>
+                <span class="title-line reveal-up title-italic" style="--delay: 0.4s">Meets</span>
+                <span class="title-line reveal-up" style="--delay: 0.6s">Architecture</span>
+            </h1>
+            <p class="hero-subtitle reveal-up" style="--delay: 0.8s">
+                Discover the world's most exclusive residences, meticulously curated for those who demand nothing less than extraordinary.
+            </p>
+            <div class="hero-actions reveal-up" style="--delay: 1s">
+                <a href="#properties" class="btn btn-primary">
+                    <span>Explore Collection</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#about" class="btn btn-ghost">
+                    <span>Our Story</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll to Explore</span>
+        </div>
+        <div class="hero-info-strip">
+            <div class="info-item">
+                <span class="info-label">Locations</span>
+                <span class="info-value">40+ Cities</span>
+            </div>
+            <div class="info-divider"></div>
+            <div class="info-item">
+                <span class="info-label">Portfolio</span>
+                <span class="info-value">$12B+</span>
+            </div>
+            <div class="info-divider"></div>
+            <div class="info-item">
+                <span class="info-label">Exclusive</span>
+                <span class="info-value">500+ Estates</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-left">
+                    <div class="section-tag reveal-up">
+                        <span class="tag-dot"></span>
+                        About Velmora
+                    </div>
+                    <h2 class="section-title reveal-up">
+                        Redefining the <br><em>Art of Living</em>
+                    </h2>
+                    <p class="about-text reveal-up">
+                        For over three decades, Velmora Estates has been the trusted name in ultra-luxury real estate. We don't just sell properties — we curate lifestyles, craft legacies, and deliver experiences that transcend the ordinary.
+                    </p>
+                    <p class="about-text reveal-up">
+                        Every estate in our portfolio is hand-selected, meeting the most rigorous standards of architecture, location, and exclusivity. Our white-glove concierge approach ensures every client receives a bespoke journey from first viewing to final keys.
+                    </p>
+                    <div class="about-features reveal-up">
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <h4>Global Presence</h4>
+                                <p>Properties across 40+ world-class destinations</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                            </div>
+                            <div>
+                                <h4>White-Glove Service</h4>
+                                <p>Dedicated concierge from inquiry to closing</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <div>
+                                <h4>Verified Excellence</h4>
+                                <p>Every property meets our 200-point quality standard</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-right reveal-up">
+                    <div class="about-image-wrapper">
+                        <img src="images/property-1.png" alt="Luxury living" class="about-image">
+                        <div class="about-image-accent"></div>
+                        <div class="about-experience-badge">
+                            <span class="exp-number">37</span>
+                            <span class="exp-text">Years of<br>Excellence</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section class="section properties" id="properties">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag reveal-up">
+                    <span class="tag-dot"></span>
+                    Featured Collection
+                </div>
+                <h2 class="section-title reveal-up">
+                    Exclusive <em>Properties</em>
+                </h2>
+                <p class="section-subtitle reveal-up">
+                    A curated selection of the world's most extraordinary residences, each representing the pinnacle of luxury living.
+                </p>
+            </div>
+            <div class="properties-filter reveal-up">
+                <button class="filter-btn active" data-filter="all">All Estates</button>
+                <button class="filter-btn" data-filter="villa">Villas</button>
+                <button class="filter-btn" data-filter="penthouse">Penthouses</button>
+                <button class="filter-btn" data-filter="mansion">Mansions</button>
+            </div>
+            <div class="properties-grid">
+                <!-- Property 1 -->
+                <div class="property-card reveal-up" data-category="villa">
+                    <div class="property-image-wrapper">
+                        <img src="images/property-1.png" alt="Villa Serenità" class="property-image">
+                        <div class="property-overlay">
+                            <a href="#" class="property-view-btn">View Details</a>
+                        </div>
+                        <div class="property-badge">Featured</div>
+                        <div class="property-price">$18.5M</div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-location">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Beverly Hills, California
+                        </div>
+                        <h3 class="property-name">Villa Serenità</h3>
+                        <p class="property-desc">An architectural masterpiece nestled in the hillside with panoramic city views and Italian-inspired gardens.</p>
+                        <div class="property-meta">
+                            <span><strong>6</strong> Beds</span>
+                            <span><strong>8</strong> Baths</span>
+                            <span><strong>12,400</strong> sqft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property 2 -->
+                <div class="property-card reveal-up" data-category="penthouse">
+                    <div class="property-image-wrapper">
+                        <img src="images/property-2.png" alt="The Apex Penthouse" class="property-image">
+                        <div class="property-overlay">
+                            <a href="#" class="property-view-btn">View Details</a>
+                        </div>
+                        <div class="property-badge badge-new">New Listing</div>
+                        <div class="property-price">$32.0M</div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-location">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Manhattan, New York
+                        </div>
+                        <h3 class="property-name">The Apex Penthouse</h3>
+                        <p class="property-desc">A sky-high sanctuary crowning one of Manhattan's most prestigious towers, with 360° skyline views.</p>
+                        <div class="property-meta">
+                            <span><strong>5</strong> Beds</span>
+                            <span><strong>6</strong> Baths</span>
+                            <span><strong>9,800</strong> sqft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property 3 -->
+                <div class="property-card reveal-up" data-category="mansion">
+                    <div class="property-image-wrapper">
+                        <img src="images/hero-bg.png" alt="Château Lumière" class="property-image">
+                        <div class="property-overlay">
+                            <a href="#" class="property-view-btn">View Details</a>
+                        </div>
+                        <div class="property-badge badge-exclusive">Exclusive</div>
+                        <div class="property-price">$45.0M</div>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-location">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Côte d'Azur, France
+                        </div>
+                        <h3 class="property-name">Château Lumière</h3>
+                        <p class="property-desc">A historic French estate reimagined for modern luxury, with private vineyards, spa, and Mediterranean views.</p>
+                        <div class="property-meta">
+                            <span><strong>10</strong> Beds</span>
+                            <span><strong>12</strong> Baths</span>
+                            <span><strong>22,000</strong> sqft</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="properties-cta reveal-up">
+                <a href="#" class="btn btn-primary btn-dark">
+                    <span>View Full Portfolio</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats / Legacy Section -->
+    <section class="section stats" id="stats">
+        <div class="stats-bg-pattern"></div>
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag reveal-up">
+                    <span class="tag-dot"></span>
+                    Our Legacy
+                </div>
+                <h2 class="section-title reveal-up">
+                    Numbers That Speak <em>Power</em>
+                </h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card reveal-up">
+                    <div class="stat-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    </div>
+                    <div class="stat-number" data-target="2750">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Properties Sold</div>
+                    <div class="stat-accent"></div>
+                </div>
+                <div class="stat-card reveal-up">
+                    <div class="stat-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <div class="stat-number" data-target="37">0</div>
+                    <div class="stat-suffix"></div>
+                    <div class="stat-label">Years of Excellence</div>
+                    <div class="stat-accent"></div>
+                </div>
+                <div class="stat-card reveal-up">
+                    <div class="stat-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <div class="stat-number" data-target="12">0</div>
+                    <div class="stat-suffix">B+</div>
+                    <div class="stat-label">Portfolio Value (USD)</div>
+                    <div class="stat-accent"></div>
+                </div>
+                <div class="stat-card reveal-up">
+                    <div class="stat-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-suffix">%</div>
+                    <div class="stat-label">Client Satisfaction</div>
+                    <div class="stat-accent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag reveal-up">
+                    <span class="tag-dot"></span>
+                    Client Stories
+                </div>
+                <h2 class="section-title reveal-up">
+                    Voices of <em>Distinction</em>
+                </h2>
+            </div>
+            <div class="testimonial-slider reveal-up">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">"</div>
+                        <p class="testimonial-text">
+                            Velmora Estates didn't just find us a property — they found us a legacy. The attention to detail, the discretion, the sheer caliber of their portfolio is unmatched. Our villa in Tuscany is beyond anything we imagined.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JC</div>
+                            <div class="author-info">
+                                <h4>James & Catherine Whitmore</h4>
+                                <p>CEO, Whitmore Capital — London</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-stars">★★★★★</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">"</div>
+                        <p class="testimonial-text">
+                            Working with Velmora was like having a personal art curator for real estate. Every property they presented was a masterpiece. We closed on a Manhattan penthouse that exceeded every expectation.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SR</div>
+                            <div class="author-info">
+                                <h4>Sofia Reynolds</h4>
+                                <p>Founder, Atelier Noir — Paris</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-stars">★★★★★</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">"</div>
+                        <p class="testimonial-text">
+                            The level of professionalism and market insight that Velmora brings to the table is simply extraordinary. They navigated a complex international acquisition with remarkable finesse and confidentiality.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AK</div>
+                            <div class="author-info">
+                                <h4>Alexander König</h4>
+                                <p>Chairman, König Industries — Berlin</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-stars">★★★★★</div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="slider-btn slider-prev" id="sliderPrev" aria-label="Previous testimonial">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    </button>
+                    <div class="slider-dots" id="sliderDots">
+                        <span class="slider-dot active"></span>
+                        <span class="slider-dot"></span>
+                        <span class="slider-dot"></span>
+                    </div>
+                    <button class="slider-btn slider-next" id="sliderNext" aria-label="Next testimonial">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="section cta-banner">
+        <div class="cta-bg-gradient"></div>
+        <div class="container">
+            <div class="cta-content reveal-up">
+                <h2 class="cta-title">Ready to Discover<br><em>Your Legacy?</em></h2>
+                <p class="cta-text">
+                    Begin your journey to extraordinary living. Our expert advisors are ready to guide you to your perfect estate.
+                </p>
+                <div class="cta-actions">
+                    <a href="#contact" class="btn btn-primary btn-large">
+                        <span>Book a Private Consultation</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="tel:+18001234567" class="btn btn-ghost btn-large">
+                        <span>+1 800 VELMORA</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-left">
+                    <div class="section-tag reveal-up">
+                        <span class="tag-dot"></span>
+                        Get in Touch
+                    </div>
+                    <h2 class="section-title reveal-up">
+                        Begin Your <em>Journey</em>
+                    </h2>
+                    <p class="contact-text reveal-up">
+                        Whether you're seeking a private island, a Parisian pied-à-terre, or a mountainside retreat, our advisors are ready to make the extraordinary your reality.
+                    </p>
+                    <div class="contact-details reveal-up">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <h4>Visit Us</h4>
+                                <p>1 Velmora Place, Beverly Hills, CA 90210</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+1 (800) VEL-MORA</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>concierge@velmoraestates.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-right reveal-up">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" placeholder="Alexander" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" placeholder="König" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+1 (000) 000-0000">
+                        </div>
+                        <div class="form-group">
+                            <label for="interest">I'm Interested In</label>
+                            <select id="interest" name="interest">
+                                <option value="" disabled selected>Select a category</option>
+                                <option value="villa">Luxury Villas</option>
+                                <option value="penthouse">Penthouses</option>
+                                <option value="mansion">Mansions & Châteaux</option>
+                                <option value="waterfront">Waterfront Estates</option>
+                                <option value="international">International Properties</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us about your dream property..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send Inquiry</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo footer-logo">
+                        <span class="logo-icon">◆</span>
+                        <span class="logo-text">VELMORA</span>
+                        <span class="logo-sub">ESTATES</span>
+                    </a>
+                    <p class="footer-tagline">Curating the world's most extraordinary residences since 1987.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.13C5.12 19.56 12 19.56 12 19.56s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Properties</h4>
+                    <ul>
+                        <li><a href="#">Luxury Villas</a></li>
+                        <li><a href="#">Penthouses</a></li>
+                        <li><a href="#">Waterfront</a></li>
+                        <li><a href="#">International</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Team</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Buying</a></li>
+                        <li><a href="#">Selling</a></li>
+                        <li><a href="#">Property Management</a></li>
+                        <li><a href="#">Concierge</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Velmora Estates. All Rights Reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
